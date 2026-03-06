@@ -1,0 +1,24 @@
+{
+  "name": "zoom-mosaic",
+  "version": "1.0.0",
+  "description": "Full-grid Zoom meeting viewer for big screens — joins a regular Zoom meeting via the Meeting SDK and displays gallery view fullscreen",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently -n api,app -c blue,green \"node server.js\" \"vite\"",
+    "build": "vite build",
+    "start": "NODE_ENV=production node server.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@zoom/meetingsdk": "^3.11.0",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "concurrently": "^9.0.0"
+  }
+}

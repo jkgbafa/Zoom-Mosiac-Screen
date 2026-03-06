@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zoom Mosaic — Big Screen Grid Viewer</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- ── Join Screen ── -->
+  <div id="join-screen">
+    <div class="join-card">
+      <h1>Zoom Mosaic</h1>
+      <p class="subtitle">Full-Grid Meeting Viewer for Big Screens</p>
+
+      <div class="form-group">
+        <label for="meeting-number">Meeting Number</label>
+        <input type="text" id="meeting-number" placeholder="e.g. 123 456 7890" autofocus />
+      </div>
+
+      <div class="form-group">
+        <label for="meeting-password">Meeting Passcode</label>
+        <input type="text" id="meeting-password" placeholder="Meeting passcode" />
+      </div>
+
+      <div class="form-group">
+        <label for="user-name">Display Name (shown to other participants)</label>
+        <input type="text" id="user-name" value="Big Screen" />
+      </div>
+
+      <div class="form-group">
+        <label for="user-email">Email</label>
+        <input type="email" id="user-email" value="jkgbafa@gmail.com" />
+      </div>
+
+      <button id="join-btn" class="btn-primary">Join Meeting</button>
+
+      <div id="status" class="status-msg" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- ── Meeting Screen ── -->
+  <div id="meeting-screen" style="display:none;">
+    <!-- Zoom Meeting SDK renders inside this element -->
+    <div id="meetingSDKElement"></div>
+
+    <!-- Floating controls (visible on hover) -->
+    <div id="controls">
+      <button id="btn-fullscreen" title="Fullscreen (F)">Fullscreen</button>
+      <button id="btn-leave" title="Leave meeting">Leave</button>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
